@@ -50,4 +50,4 @@ status and the decisions.
 Logic ported from [oura-ring](https://github.com/hedgertronic/oura-ring) (MIT)
 and [Oura-Home-Assistant-Integration](https://github.com/louispires/Oura-Home-Assistant-Integration)
 (MIT), see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Licensed under
-the Apache License 2.0 ([LICENSE](LICENSE)). Oura is a trademark of its owner.
+the Apache License 2.0 ([LICENSE](LICENSE)). Oura and its logo are trademarks of Oura Health Oy. This integration is unofficial and is not affiliated with, endorsed or sponsored by Oura Health Oy.

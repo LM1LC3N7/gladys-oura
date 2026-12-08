@@ -12,8 +12,7 @@ fréquence cardiaque.
 > quand l’application Oura synchronise : elles peuvent être en retard,
 > manquer ou être fausses.
 
-Intégration non officielle, sans lien avec Oura. Oura est une marque de son
-propriétaire. **Jamais testée avec un vrai appareil** (bague) ni avec un vrai
+Oura et son logo sont des marques d'Oura Health Oy. Cette intégration est non officielle, sans lien avec Oura Health Oy ni approuvée par Oura Health Oy. **Jamais testée avec un vrai appareil** (bague) ni avec un vrai
 compte : les réponses de l’API ont été reproduites d’après la documentation
 d’Oura, la bibliothèque oura-ring et l’intégration Home Assistant.
 

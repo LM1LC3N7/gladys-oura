@@ -48,6 +48,8 @@ up to date at the end of every milestone.
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): logo NOT used: https://ouraring.com/intellectual-property-notice and the footer of https://ouraring.com/ say the Oura trademarks may not be used or reproduced without permission; Oura Health Oy read in the footer and that notice.
+
 - **Version 0.1.0 set by hand** in `package.json`, `package-lock.json`, the
   manifest and `docker_image` (`ghcr.io/lm1lc3n7/gladys-oura:0.1.0`); the
   first patch release gives 0.1.1.

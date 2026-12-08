@@ -10,8 +10,7 @@ the day, latest heart rate.
 > treatment decision. They come from the Oura cloud when the Oura app syncs:
 > they may be late, missing or wrong.
 
-Unofficial integration, not affiliated with Oura. Oura is a trademark of its
-owner. **Never tested with a real device** (ring) nor with a real account: the
+Oura and its logo are trademarks of Oura Health Oy. This integration is unofficial and is not affiliated with, endorsed or sponsored by Oura Health Oy. **Never tested with a real device** (ring) nor with a real account: the
 answers of the API were modelled on the Oura documentation, on the oura-ring
 library and on the Home Assistant integration.
 

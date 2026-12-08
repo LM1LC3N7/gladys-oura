@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Oura (no logo: the official site reserves its trademarks)
+
 ## [0.1.4] - 2026-12-03
 
 ### Security
